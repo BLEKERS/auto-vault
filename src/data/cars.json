@@ -1,0 +1,32 @@
+[
+  {
+    "id": "fortuner-2023",
+    "name": "Toyota Fortuner",
+    "year": 2023,
+    "price": "₱1,850,000",
+    "location": "Cebu City",
+    "image": "/cars/fortuner.jpg",
+    "imageAlt": "White Toyota Fortuner parked in a lot",
+    "specs": ["38,000 km", "Diesel", "Automatic"]
+  },
+  {
+    "id": "c200-amg-2022",
+    "name": "Mercedes-Benz C200 AMG",
+    "year": 2022,
+    "price": "₱3,450,000",
+    "location": "Mandaue City",
+    "image": "/cars/mercedes-c200.jpg",
+    "imageAlt": "Black Mercedes-Benz C-Class parked in a lot",
+    "specs": ["24,000 km", "Gasoline", "Automatic"]
+  },
+  {
+    "id": "land-cruiser-prado-2023",
+    "name": "Toyota Land Cruiser Prado",
+    "year": 2023,
+    "price": "₱2,950,000",
+    "location": "Lapu-Lapu City",
+    "image": "/cars/land-cruiser.jpg",
+    "imageAlt": "Black Toyota Land Cruiser Prado on the road",
+    "specs": ["31,000 km", "Diesel", "Automatic"]
+  }
+]
