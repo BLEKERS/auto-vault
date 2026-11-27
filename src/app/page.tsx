@@ -17,7 +17,7 @@ export default function Home() {
         <Hero />
         <TrustBadges />
         <HowItWorks />
-        <section id="featured-cars" className="bg-white py-[72px]">
+        <section id="featured-cars" className="scroll-mt-20 bg-white py-[72px]">
           <div className="wrap">
             <div className="flex flex-col justify-between gap-5 sm:flex-row sm:items-end">
               <div className="max-w-2xl">

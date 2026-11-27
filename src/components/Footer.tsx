@@ -26,7 +26,7 @@ export default function Footer() {
             </ul>
           </div>
 
-          <div id="contact">
+          <div id="contact" className="scroll-mt-20">
             <p className="text-sm font-bold text-white">Get started</p>
             <p className="mt-4 text-sm leading-relaxed">
               Ready to list or view a car? Send your details and the team will guide your next step.

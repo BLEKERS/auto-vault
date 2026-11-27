@@ -1,9 +1,9 @@
 import Image from "next/image";
-import { ArrowRight, BadgeCheck, Search } from "lucide-react";
+import { ArrowRight, BadgeCheck } from "lucide-react";
 
 export default function Hero() {
   return (
-    <section id="top" className="relative z-0 flex min-h-[calc(100svh-73px)] items-center overflow-hidden bg-navy text-white">
+    <section id="top" className="relative z-0 flex min-h-svh scroll-mt-20 items-center overflow-hidden bg-navy text-white">
       <picture className="absolute inset-0 z-0 after:absolute after:inset-0 after:z-10 after:bg-gradient-to-r after:from-navy after:via-navy/95 after:to-navy/45 after:content-['']">
         <Image
           src="/cars/hero-mercedes.jpg"
@@ -16,7 +16,7 @@ export default function Hero() {
         />
       </picture>
 
-      <div className="wrap relative z-20 grid gap-10 py-10 sm:py-16 lg:grid-cols-2 lg:items-start">
+      <div className="wrap relative z-20 grid gap-10 pt-28 pb-10 sm:pt-32 sm:pb-16 lg:grid-cols-2 lg:items-start">
         <div className="hero-text max-w-2xl">
           <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gold/40 bg-gold/10 px-4 py-2 text-xs font-semibold tracking-wide text-gold uppercase">
             <BadgeCheck className="size-4" aria-hidden="true" />
@@ -37,11 +37,10 @@ export default function Hero() {
               <ArrowRight className="size-4" aria-hidden="true" />
             </a>
             <a
-              href="#how-it-works"
-              className="inline-flex h-12 items-center justify-center gap-2 rounded-full border border-white/25 px-6 text-xs font-semibold text-white transition hover:border-gold hover:text-gold sm:text-sm"
+              href="#contact"
+              className="inline-flex h-12 items-center justify-center rounded-full border border-white/25 px-6 text-xs font-semibold text-white transition hover:border-gold hover:text-gold sm:text-sm"
             >
-              <Search className="size-4" aria-hidden="true" />
-              See How It Works
+              Sell Your Car With Us
             </a>
           </div>
         </div>

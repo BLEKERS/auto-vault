@@ -25,8 +25,8 @@ const items = [
 
 export default function TrustBadges() {
   return (
-    <section id="trust" className="border-b border-slate-200 bg-white">
-      <div className="wrap pt-36 pb-4">
+    <section id="trust" className="scroll-mt-20 border-b border-slate-200 bg-white">
+      <div className="wrap py-16">
         <div data-ui className="grid min-h-32 gap-6 sm:grid-cols-2 lg:grid-cols-4">
           {items.map(({ icon: Icon, title, description }) => (
             <div key={title} className="flex gap-3">

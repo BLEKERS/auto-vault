@@ -20,7 +20,7 @@ const steps = [
 
 export default function HowItWorks() {
   return (
-    <section id="how-it-works" className="bg-slate-50 py-20">
+    <section id="how-it-works" className="scroll-mt-20 bg-slate-50 py-20">
       <div className="wrap">
         <div className="max-w-2xl">
           <p className="text-xs font-bold tracking-[0.2em] text-[#8b6b2f] uppercase">How it works</p>
